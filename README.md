@@ -29,16 +29,18 @@ Grado 2 - Fórmula de Bháskara
 
 Para ecuaciones de la forma:
 
-ax2+bx+c=0ax^2 + bx + c = 0ax2+bx+c=0
+ax2+bx+c=0
 
 se utiliza la fórmula general:
 
 x=−b±b2−4ac2ax=\frac{-b\pm\sqrt{b^2-4ac}}{2a}x=2a−b±b2−4ac​​
+
+
 Grado 3 - Método de Cardano
 
 Permite resolver ecuaciones cúbicas:
 
-ax3+bx2+cx+d=0ax^3+bx^2+cx+d=0ax3+bx2+cx+d=0
+ax3+bx2+cx+d=0
 
 mediante transformaciones algebraicas que reducen la ecuación a una forma simplificada.
 
@@ -46,7 +48,7 @@ Grado 4 - Método de Ferrari
 
 Desarrollado por Lodovico Ferrari, permite resolver:
 
-ax4+bx3+cx2+dx+e=0ax^4+bx^3+cx^2+dx+e=0ax4+bx3+cx2+dx+e=0
+ax4+bx3+cx2+dx+e=0
 
 mediante una ecuación cúbica auxiliar denominada resolvente cúbica.
 
@@ -62,9 +64,7 @@ Shell
 git clone https://github.com/usuario/polysolver.git
 cd polysolver
 2. Crear entorno virtual (opcional)
-
 Windows:
-
 Shell
 python -m venv venv
 venv\Scripts\activate
